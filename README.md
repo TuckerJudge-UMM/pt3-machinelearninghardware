@@ -8,6 +8,8 @@ pics or it didn't happen:
 this was the script given in class that we used to make the model. 
 https://colab.research.google.com/drive/1KFuv3KXt7o8sJW2YBWD3knXA1OAOuPrz?usp=sharing.
 
+From part 2, we changed the command responder to have only the one new cmd. Changed the kCategoryCount, added hi_morris, changed the ksliceCount to 99, boosted the tensor arena size a little bit, and changed the model and length.
+
 The data was given to us to use by Prof. Guan.
 
 Rerunning training and conversion steps:
