@@ -1,5 +1,8 @@
 # pt3-machinelearninghardware
 
+pics or it didn't happen:
+<img width="3024" height="4032" alt="IMG_5071" src="https://github.com/user-attachments/assets/cf721c08-8803-476a-9a42-e00f0e7071aa" />
+<img width="3024" height="4032" alt="IMG_5071" src="https://github.com/user-attachments/assets/3e40ecd3-b77f-4fbd-b697-46ca0f08ba6a" />
 
 this was the script given in class that we used to make the model. 
 https://colab.research.google.com/drive/1KFuv3KXt7o8sJW2YBWD3knXA1OAOuPrz?usp=sharing.
